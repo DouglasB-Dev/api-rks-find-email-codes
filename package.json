@@ -1,0 +1,21 @@
+{
+  "name": "find-email-codes",
+  "version": "1.0.0",
+  "description": "Express API para extraer el último código de Stellar MLS desde IMAP",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "echo \"No tests configured\""
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "html-to-text": "^9.0.5",
+    "imap": "^0.8.19",
+    "mailparser": "^3.9.0"
+  }
+}
